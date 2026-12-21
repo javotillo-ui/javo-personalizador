@@ -5,5 +5,16 @@
   "version": "1.0.0",
   "author": {
     "name": "Javier Ferrando"
-  }
+  },
+  "repository": "https://github.com/javotillo-ui/javo-personalizador",
+  "homepage": "https://github.com/javotillo-ui/javo-personalizador",
+  "keywords": [
+    "prompts",
+    "productividad",
+    "espanol",
+    "instrucciones"
+  ],
+  "privacyPolicyUrl": "https://github.com/javotillo-ui/javo-personalizador/blob/main/PRIVACY.md",
+  "documentationUrl": "https://github.com/javotillo-ui/javo-personalizador/blob/main/README.md",
+  "supportUrl": "https://github.com/javotillo-ui/javo-personalizador/issues"
 }

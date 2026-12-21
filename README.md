@@ -14,3 +14,11 @@ Añade este plugin a Claude y selecciona su skill con `/`. En Claude Code, usa e
 Solo incluye instrucciones Markdown. No incluye conectores, procesos, scripts de ejecución, telemetría propia ni credenciales. No envía datos a servicios de Javier Ferrando. Se aplican las condiciones y la configuración de datos de Claude. Evita pegar material confidencial que no estés autorizado a procesar.
 
 © Javier Ferrando.
+
+## Ejemplos
+
+- Soy responsable de soporte en una empresa ficticia: crea instrucciones globales y de proyecto para resumir incidencias.
+- Revisa este perfil ficticio: «Sé breve. Incluye todos los detalles. Si falta un plazo, decide tú».
+- Prueba estas instrucciones ficticias: «No inventes fechas; señala supuestos y no envíes mensajes».
+
+No requiere cuenta de prueba ni credenciales adicionales. Si no se activa la skill, selecciónala desde el menú de Claude. Para dudas, abre un issue sin publicar datos personales.
