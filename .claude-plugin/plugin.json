@@ -1,0 +1,9 @@
+{
+  "name": "javo-personalizador",
+  "displayName": "JaVO Personalizador",
+  "description": "Convierte tu área, rol y forma de trabajar en instrucciones de Claude comprobables, portátiles y fáciles de mantener.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Javier Ferrando"
+  }
+}
